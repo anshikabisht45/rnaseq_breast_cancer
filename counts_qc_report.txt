@@ -1,0 +1,52 @@
+==============================================================================
+Quality Control Report: Gene Counts Processing for DESeq2
+==============================================================================
+Generated: 2026-01-30 23:33:17
+
+--- INPUT FILE ---
+Path: GSE209998_AUR_129_raw_counts.txt.gz
+Size: 13.7 MB
+Delimiter: tab-separated
+Raw dimensions: 58387 rows x 130 columns
+
+--- GENE ID COLUMN ---
+First column designated as 'gene_id'
+Sample gene IDs: DDX11L1, WASH7P, MIR6859-3, RP11-34P13.3, MIR1302-9
+
+--- DUPLICATE HANDLING ---
+Unique duplicate gene IDs found: 2
+Total duplicate rows: 2
+Method applied: summed
+Sample duplicates: 43891, 43892
+Genes after deduplication: 58385
+
+--- SAMPLE NAMES ---
+Number of samples: 129
+Sample names cleaned/modified: 129
+Cleaning applied: removed quotes, trimmed whitespace, replaced spaces/dots/dashes with underscores
+
+--- DATA CONVERSION ---
+Non-numeric entries coerced to NA: 0
+NA values replaced with 0: 0
+
+--- ROUNDING FOR DESEQ2 ---
+Samples with non-integer values: 129
+Rounding method applied: round
+
+--- OUTPUT FILES ---
+Raw preserved counts: counts_raw_preserved.csv.gz
+  - Format: gzipped CSV with gene_id column
+  - Values: original numeric values preserved
+  - Dimensions: 58385 genes x 129 samples
+
+DESeq2-ready counts: counts_for_deseq2.csv.gz
+  - Format: gzipped CSV with gene_id column
+  - Values: integer counts (round applied)
+  - Dimensions: 58385 genes x 129 samples
+
+--- SUMMARY ---
+Processing completed successfully.
+All transformations documented above.
+Files ready for DESeq2 analysis.
+==============================================================================
+
